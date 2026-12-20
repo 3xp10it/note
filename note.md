@@ -4244,5 +4244,10 @@ $_POST[b]="",是个空字符串,isset返回true
 498.视频文字提取
     https://www.freeconvert.com/zh-CN/convert/video-to-mp3
     https://wave.co/zh/tools/transcribe-audio
+
+499.dell显示器内置扬声器没有声音解决办法
+    设备管理器 → 声音、视频和游戏控制器 → 右键 NVIDIA High Definition Audio → 禁用 → 再启用（相当于让它重新握手，几秒）
+    或者把 DP 线拔了重插 / 显示器断电 10 秒
+    原理是:显示器音频通道卡死、重新握手后恢复
 ```
 
